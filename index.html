@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Obfuscate / Deobfuscate Maker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>Obfuscate / Deobfuscate Maker</h1>
+
+
+<div class="box">
+<h2>Obfuscate</h2>
+<textarea id="inputObf" placeholder="Paste URLs here to obfuscate, one per line"></textarea>
+<div class="buttons">
+<button id="runObf">Obfuscate</button>
+<button id="copyObf">Copy Output</button>
+<button id="downloadObf">Download</button>
+</div>
+<pre id="outputObf"></pre>
+</div>
+
+
+<div class="box">
+<h2>Deobfuscate</h2>
+<textarea id="inputDeobf" placeholder="Paste obfuscated URLs here, one per line"></textarea>
+<div class="buttons">
+<button id="runDeobf">Deobfuscate</button>
+<button id="copyDeobf">Copy Output</button>
+<button id="downloadDeobf">Download</button>
+</div>
+<pre id="outputDeobf"></pre>
+</div>
+
+
+<p class="disclaimer">This tool only transforms text. It will not fetch or validate URLs.</p>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
